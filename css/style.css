@@ -11,3 +11,19 @@
     padding: 50px;
     background-color: rgb(255, 195, 232);
 }
+
+ol li{
+    padding: 10px 0px;
+    margin: 0px 35px;
+}
+
+form{
+    background-color: aliceblue;
+    padding: 15px;
+
+}
+
+h1,h2{
+    padding: 10px 0px;
+    
+}
