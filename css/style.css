@@ -3,3 +3,11 @@
     padding: 0px;
     font-family:' Roboto', ;
 }
+
+#geral{
+    width: 500px;
+    min-height: 800px;
+    margin: 20px auto;
+    padding: 50px;
+    background-color: rgb(255, 195, 232);
+}
